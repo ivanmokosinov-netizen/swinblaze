@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f8">
+  <meta name="description" content="SwinBlaze — Minecraft-сервер с тремя авторскими мини-играми и BedWars. Java Edition 1.21.4.">
+  <title>SwinBlaze — Minecraft Server</title>
+  <link rel="preload" as="image" href="assets/minipig.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="entry-gate" id="entry-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title-1">
+    <div class="gate-window">
+      <div class="gate-topline">
+        <span>SWINBLAZE / ОТДЕЛ ПРИВИЛЕГИЙ</span>
+        <button class="gate-close" type="button" aria-label="Закрыть окно">×</button>
+      </div>
+      <div class="gate-progress" aria-hidden="true"><span class="is-current"></span><span></span><span></span></div>
+      <section class="gate-step is-active" data-step="1">
+        <p class="eyebrow">ВОПРОС 01 / 03</p>
+        <h2 id="gate-title-1">Хотите привилегию<br><em>на сервере?</em></h2>
+                <div class="gate-actions">
+          <a class="gate-primary" href="https://t.me/t5mpd" target="_blank" rel="noopener noreferrer" data-gate-dismiss>Да, покажите</a>
+          <button class="gate-secondary" type="button" data-gate-next>Нет, я просто смотрю</button>
+        </div>
+      </section>
+      <section class="gate-step" data-step="2" aria-hidden="true">
+        <p class="eyebrow">ВОПРОС 02 / 03</p>
+        <h2 id="gate-title-2">Точно<br><em>не хотите?</em></h2>
+                <div class="gate-actions">
+          <a class="gate-primary" href="https://t.me/t5mpd" target="_blank" rel="noopener noreferrer" data-gate-dismiss>Ладно, показывайте</a>
+          <button class="gate-secondary" type="button" data-gate-next>Точно нет</button>
+        </div>
+      </section>
+      <section class="gate-step" data-step="3" aria-hidden="true">
+        <p class="eyebrow">ВОПРОС 03 / 03</p>
+        <h2 id="gate-title-3">Может,<br><em>как-нибудь?</em></h2>
+                <div class="gate-actions">
+          <a class="gate-primary" href="https://t.me/t5mpd" target="_blank" rel="noopener noreferrer" data-gate-dismiss>Может быть</a>
+          <button class="gate-secondary" type="button" data-gate-dismiss>Не, никак</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="topline"><span>MINECRAFT SERVER</span><span>JAVA EDITION / 1.21.4</span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="SwinBlaze — на главную">
+      <img src="assets/logo.jpg" alt="Логотип SwinBlaze" width="48" height="48">
+      <span class="brand-copy"><strong>SwinBlaze</strong><small>МИНИ-ИГРЫ / BEDWARS</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+    <nav id="main-nav" class="main-nav" aria-label="Главная навигация">
+      <a href="#games">Игры</a>
+      <a href="#about">О сервере</a>
+      <a href="#donate">Привилегии</a>
+      <a class="nav-telegram" href="https://t.me/t5mpd" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-mark"></span> SWINBLAZE / JAVA 1.21.4</p>
+        <h1>Мы Хеллоуин не празднуем.<br><em>Мы в нём живём.</em></h1>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#games">Смотреть режимы <span aria-hidden="true">↘</span></a>
+          <a class="button button-outline" href="https://t.me/t5mpd" target="_blank" rel="noopener noreferrer">Как подключиться <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-facts" aria-label="Параметры сервера">
+          <div><strong>1.21.4</strong><span>версия Java</span></div>
+          <div><strong>24</strong><span>слота сервера</span></div>
+          <div><strong>4</strong><span>игровых режима</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Фирменная иллюстрация SwinBlaze">
+        <div class="art-index">SB / 001</div>
+        <div class="art-background"></div>
+        <img class="art-pig" src="assets/minipig.png" alt="Пиксельная свинья из Minecraft">
+        <img class="art-flower-pig" src="assets/hero-pig.webp" alt="Свинья с сакурной отделкой">
+        <div class="art-caption"><span>SWINBLAZE</span><span>ТРИ МИНИ-ИГРЫ / BEDWARS</span></div>
+        <span class="petal petal-a" aria-hidden="true"></span>
+        <span class="petal petal-b" aria-hidden="true"></span>
+        <span class="petal petal-c" aria-hidden="true"></span>
+        <span class="petal petal-d" aria-hidden="true"></span>
+        <span class="petal petal-e" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Особенности сервера">
+      <div class="ticker-track">
+        <span>лунная призма дай мне похуизма</span><i></i><span>лунная призма дай мне похуизма</span><i></i>
+      </div>
+    </div>
+
+    <section class="games-section section-wrap" id="games">
+      <div class="section-heading games-heading">
+        <h2>это не катастрофа<br><em>это для сюжета))</em></h2>
+      </div>
+
+      <div class="game-list">
+        <article class="game-row">
+          <div class="game-number">01</div>
+          <div class="game-main"><h3>Битва на Т-глайдерах</h3><p>У каждого игрока — Т-образный глайдер из пяти блоков. Мышь или A/D — поворот, W — разгон, S — торможение и движение назад, наклон взгляда — высота. Соперника можно снести носом или сбить снежком. Последний оставшийся в воздухе забирает раунд.</p></div>
+          <div class="game-meta"><strong>90 секунд</strong><span>2–12 игроков</span></div>
+        </article>
+        <article class="game-row">
+          <div class="game-number">02</div>
+          <div class="game-main"><h3>Ловец бутылочек</h3><p>Сверху падают четыре вида бутылочек. Три дают +1 очко, красная вода отнимает −2 и подбрасывает вверх.</p></div>
+          <div class="game-meta"><strong>60 секунд</strong><span>1–12 игроков</span></div>
+        </article>
+        <article class="game-row">
+          <div class="game-number">03</div>
+          <div class="game-main"><h3>Бункер</h3><p>Один игрок прячет маяк за 45 секунд. Второй получает кирку, топор и три TNT, чтобы за минуту найти и разрушить постройку.</p></div>
+          <div class="game-meta"><strong>45 + 60 секунд</strong><span>2 игрока</span></div>
+        </article>
+        <article class="game-row">
+          <div class="game-number">04</div>
+          <div class="game-main"><h3>Новогодний BedWars</h3><p>Четыре команды, собственные базы и кровати, которые лучше не оставлять без защиты. Собирай ресурсы, покупай снаряжение и уничтожай кровати соперников.</p></div>
+          <div class="game-meta"><strong>Командная игра</strong><span>4 команды</span></div>
+        </article>
+      </div>
+      <p class="games-footnote">Т-глайдеры, Ловец бутылочек и Бункер — три режима SwinBlaze. Плюс BedWars.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-inner section-wrap">
+        <div class="about-image-wrap">
+          <img class="about-pig-photo" src="assets/pig-detail.png" alt="Свинья — неофициальный символ сервера">
+          <img class="about-meme" src="assets/meme.jpg" alt="Игровая иллюстрация из галереи SwinBlaze">
+          <img class="about-bottle" src="assets/bottle.png" alt="Игровая бутылочка">
+        </div>
+        <div class="about-copy">
+          <h2 class="about-quote">УСЛЫШАВ МОИ ЖЕЛАНИЯ,<br><em>РЫБКА СДЕЛАЛА ВИД, ЧТО СДОХЛА.</em></h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="donate-section section-wrap" id="donate" aria-label="Привилегии">
+      <div class="donate-grid donate-grid-names">
+        <article class="donate-card rank-green">
+          <div class="rank-image"><img src="assets/podswinok.png" alt="Иконка ранга Подсвинок"></div>
+          <h3>Подсвинок</h3>
+        </article>
+        <article class="donate-card rank-blue">
+          <div class="rank-image"><img src="assets/minipig.png" alt="Иконка ранга Мини-Пиг"></div>
+          <h3>Мини-Пиг</h3>
+        </article>
+        <article class="donate-card rank-gold">
+          <div class="rank-image"><img src="assets/oligarch.png" alt="Иконка ранга Боров-Олигарх"></div>
+          <h3>Боров-Олигарх</h3>
+        </article>
+        <article class="donate-card rank-pink">
+          <div class="rank-image"><img src="assets/koryto.png" alt="Иконка ранга Властелин Корыта"></div>
+          <h3>Властелин Корыта</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="join-section">
+      <div class="join-inner section-wrap">
+        <div>
+          <p class="eyebrow">JAVA EDITION / 1.21.4</p>
+        </div>
+        <a class="join-button" href="https://t.me/t5mpd" target="_blank" rel="noopener noreferrer">
+          <span>Перейти в Telegram</span><strong aria-hidden="true">↗</strong>
+        </a>
+        <span class="join-petal join-petal-one" aria-hidden="true"></span>
+        <span class="join-petal join-petal-two" aria-hidden="true"></span>
+        <span class="join-petal join-petal-three" aria-hidden="true"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="footer-brand" href="#top"><img src="assets/logo.jpg" alt="" width="32" height="32"><span>SwinBlaze</span></a>
+    <p>Java Edition 1.21.4 · Три мини-игры · BedWars</p>
+    <a href="https://t.me/t5mpd" target="_blank" rel="noopener noreferrer">t.me/t5mpd <span aria-hidden="true">↗</span></a>
+    <small>© SwinBlaze</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
